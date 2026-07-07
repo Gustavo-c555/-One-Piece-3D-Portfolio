@@ -1,95 +1,72 @@
-# 🏴‍☠️ One Piece – 3D Portfolio
+# One Piece -- 3D Creator Portfolio
 
-Um portfólio interativo inspirado no universo de **One Piece**, criado para apresentar meus projetos e demonstrar minhas habilidades como **Programador Front-end** e **Web Designer**.
-
----
-
-## ✨ Sobre o Projeto
-
-Este projeto foi desenvolvido com foco em design moderno, animações fluidas e uma experiência imersiva para o usuário. Cada detalhe foi pensado para criar um portfólio único, combinando criatividade, performance e interatividade.
+**Por Gustavo Coelho**
 
 ---
 
-## 🚀 Recursos
+## Sobre o Projeto
 
-- 🎨 Interface inspirada em One Piece
-- 🧊 Efeito Glassmorphism
-- 🖱️ Mouse Spotlight Reveal
-- ✨ Animações suaves
-- 🧲 Efeito Magnético
-- 🎭 Objetos 3D flutuantes
-- 🌟 Efeitos de Hover personalizados
-- 📱 Layout totalmente responsivo
-- ⚡ Interface otimizada para desempenho
+Este e um portfolio premium inspirado no universo de One Piece, desenvolvido para apresentar trabalhos de criacao 3D, web design, motion design e branding.
+
+O site foi inteiramente idealizado, projetado e desenvolvido por **Gustavo Coelho**.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Autoria e Direitos Autorais
+
+**Copyright (c) 2026 Gustavo Coelho. Todos os direitos reservados.**
+
+All Rights Reserved © 2026 Gustavo Coelho.
+
+Este projeto, incluindo todo o codigo-fonte (HTML, CSS, JavaScript), design, animacoes, recursos visuais, imagens, SVGs, efeitos, tipografia, layout, estrutura e qualquer outro conteudo, e **propriedade intelectual exclusiva de Gustavo Coelho**.
+
+### Restricoes de Uso
+
+O codigo, design e todos os recursos deste projeto **NAO** podem ser:
+- Copiados, no todo ou em parte;
+- Redistribuidos, publicados ou compartilhados;
+- Modificados, adaptados ou derivados;
+- Reutilizados em outros projetos, comerciais ou nao;
+- Reproduzidos em qualquer meio ou formato;
+
+sem autorizacao expressa e por escrito do autor.
+
+Qualquer uso nao autorizado constitui violacao de direitos autorais e sera tratado conforme a legislacao vigente.
+
+---
+
+## Tecnologias Utilizadas
 
 - HTML5
-- CSS3
-- JavaScript
-- Tailwind CSS
-- Font Awesome
+- CSS3 (Tailwind CSS via CDN)
+- JavaScript vanilla
+- SVG
+- Fonte: Kanit (Google Fonts)
 
 ---
 
-## 📸 Preview
+## Efeitos e Recursos Visuais
 
-Adicione aqui uma imagem ou GIF mostrando seu site.
-
-```md
-![Preview](images/preview.gif)
-```
-
----
-
-## 🎯 Objetivo
-
-Criar um portfólio moderno e criativo para apresentar meus projetos, explorar novas técnicas de desenvolvimento Front-end e oferecer uma experiência visual diferenciada.
+- Mouse Spotlight Reveal no titulo
+- Efeito Magnet no retrato 3D
+- Marquee scroll parallax
+- Animacao de caracteres por scroll (About Me)
+- Efeito 3D Floating Hover nos objetos
+- Glassmorphism nos cards de projeto
+- Botao Premium com GIF hover e mouse tracking
+- Cards sticky com efeito de escala
+- Intersection Observer para animacoes de entrada
 
 ---
 
-## 📂 Como executar
+## Contato
 
-Clone o repositório:
-
-```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-```
-
-Entre na pasta do projeto:
-
-```bash
-cd SEU-REPOSITORIO
-```
-
-Abra o arquivo `index.html` no navegador.
+- **Autor:** Gustavo Coelho
+- **Email:** guigucoelho083@email.com
+- **Ano:** 2026
 
 ---
 
-## 📌 Status
+## Agradecimentos
 
-🚧 Em desenvolvimento
-
-Novas animações, projetos e melhorias serão adicionados continuamente.
-
----
-
-## 👨‍💻 Autor
-
-**Gustavo Coelho**
-
-Programador Front-end • Web Designer
-
----
-
-## ⭐ Apoie o projeto
-
-Se você gostou deste projeto, deixe uma ⭐ no repositório. Isso ajuda bastante e incentiva o desenvolvimento de novos projetos.
-
----
-
-## 📄 Licença
-
-Este projeto está disponível apenas para fins de estudo e demonstração em portfólio.
+Este projeto foi idealizado e desenvolvido por Gustavo Coelho, com apoio pontual das ferramentas de IA Kimi e ChatGPT durante partes do processo de desenvolvimento e refinamento do projeto.
